@@ -17,8 +17,6 @@ public class ScannerTest {
 
         System.out.printf("입력 결과 - 이름: %s , 나이: %d , 키: %.1f ", name, age, height);
 
-
-
     }
 
 }
